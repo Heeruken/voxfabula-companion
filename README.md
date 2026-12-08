@@ -72,7 +72,7 @@ Lo apri, e si apre davvero.
 
 A volte la storia ha bisogno di una scena. Il server mette il tuo personaggio al sicuro e il Companion ti mostra il
 video sopra il gioco: a te, o a tutto il gruppo insieme. Lo salti con **Esc**; se preferisci non vederli, li spegni
-nelle impostazioni. I video li scarica il Companion e restano chiusi: nessuno si rovina una sorpresa curiosando nei file.
+nelle impostazioni.
 
 ## 🚪 La porta d'ingresso: «Come entro?»
 
