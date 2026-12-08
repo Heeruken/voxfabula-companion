@@ -1,22 +1,68 @@
-# Vox Fabula Companion
+<p align="center">
+  <img src="media/banner.gif" alt="Vox Fabula Companion" width="100%">
+</p>
 
-Il programma che accompagna il server **Vox Fabula** di Neverwinter Nights: Enhanced Edition.
+<p align="center">
+  <a href="../../releases/latest"><img src="media/scarica.png" alt="Scarica per Windows" height="56"></a>
+</p>
 
-- **Voce di prossimità**: senti chi ti sta vicino in gioco, più piano man mano che si allontana.
+<p align="center">
+  <b>Il programma che accompagna <a href="https://voxfabula.it">Vox Fabula</a></b>, server italiano di gioco di ruolo su
+  Neverwinter Nights: Enhanced Edition.<br>
+  Parli con la tua voce a chi ti sta vicino in gioco, e il server ti mostra video, libri e dadi mentre la storia va avanti.
+</p>
+
+<p align="center">
+  <a href="https://voxfabula.it">Sito</a> ·
+  <a href="https://discord.gg/vN4yPJjmKE">Discord</a> ·
+  <a href="../../releases/latest">Ultima versione</a> ·
+  <a href="#english">English</a>
+</p>
+
+---
+
+## La voce è nel mondo
+
+<p align="center">
+  <img src="media/gioco_voce.gif" alt="Un gruppo cammina nella nebbia: in alto la barra della voce, Urla: ti sentono a 35 metri" width="49%">
+  <img src="media/gioco_grotta.gif" alt="Una grotta illuminata dalle torce, con il simbolo di chi sta parlando sopra i personaggi" width="49%">
+</p>
+
+- **Senti chi ti sta vicino.** Più si allontana, più la sua voce si abbassa. Dietro un muro arriva ovattata.
+- **Parli o urli.** In alto vedi fin dove arriva la tua voce: chi parla si sente a 16 metri, chi urla a 35.
+- **Vedi chi sta parlando.** Sopra il personaggio compare il simbolo della voce.
+- **Tasto per parlare o voce aperta.** Scegli il tasto che vuoi, anche i tasti laterali del mouse, e regola il volume del tuo microfono.
+
+## Un tasto solo
+
+<p align="center">
+  <img src="media/companion.gif" alt="La finestra del Companion: Entra in gioco, In gioco, Esci dal gioco, Impostazioni" width="360">
+</p>
+
+- **Entra in gioco** apre Neverwinter Nights e ti porta dritto al server.
+- **Entri da solo dal gioco?** La voce si accende comunque, e si spegne quando chiudi il gioco.
+- **Il server è aperto?** Te lo dice la prima pagina, con quanti giocatori ci sono già.
 - **Cinema e palco**: i video, i libri, i dadi e gli oggetti 3D che il server ti mostra durante la storia.
+- **Notizie e serate**: l'ultima storia della Lore e la prossima serata, sulla prima pagina.
+- **Si aggiorna da solo**: quando esce una versione nuova, te la propone all'avvio.
+
+## Il mondo di Vox Fabula
+
+<p align="center">
+  <img src="media/foto_1.jpg" width="32%"> <img src="media/foto_2.jpg" width="32%"> <img src="media/foto_3.jpg" width="32%">
+  <img src="media/foto_4.jpg" width="32%"> <img src="media/foto_5.jpg" width="32%"> <img src="media/foto_6.jpg" width="32%">
+</p>
+
+Regole di D&D 3.5, master dal vivo, storie che vanno avanti di serata in serata. Il Companion porta la voce e il cinema;
+il resto lo fate voi al tavolo.
 
 ## Scaricare e installare
 
-1. Vai su **[Releases](../../releases/latest)** e scarica `VoxFabula-Companion-Setup-<versione>.exe`.
+1. Scarica `VoxFabula-Companion-Setup-<versione>.exe` dall'**[ultima versione](../../releases/latest)**.
 2. Avvialo. Si installa solo per il tuo utente: non chiede la password di amministratore.
-3. Apri il Companion, scrivi il tuo nome account NWN e premi **Connetti**. Poi entra nel server.
+3. Apri il Companion, scrivi il nome del tuo account NWN e premi **Entra in gioco**.
 
-Serve Windows 10 o 11 a 64 bit.
-
-## Aggiornamenti
-
-Quando esce una versione nuova, il Companion te lo chiede all'avvio. Se accetti, si aggiorna da solo.
-Scarica solo da questa pagina e controlla l'impronta del file prima di installarlo.
+Serve Windows 10 o 11 a 64 bit e Neverwinter Nights: Enhanced Edition.
 
 ## Cosa fa sul tuo PC
 
@@ -24,6 +70,7 @@ Scarica solo da questa pagina e controlla l'impronta del file prima di installar
 - Si collega solo ai server di Vox Fabula e, per gli aggiornamenti, a GitHub.
 - Tutto quello che succede (video mostrati, file scaricati) è scritto nel registro attività, che vedi nella finestra.
 - Le impostazioni stanno in `%APPDATA%\Vox Fabula Companion` e restano anche se lo disinstalli.
+- Scarica solo da questa pagina e controlla l'impronta (SHA-256) del file, scritta in ogni versione.
 
 ## Licenza
 
@@ -35,10 +82,23 @@ I testi delle licenze sono nella cartella `mumble\licenses` dell'installazione.
 
 ---
 
-# Vox Fabula Companion (English)
+<a id="english"></a>
 
-The companion app for the **Vox Fabula** Neverwinter Nights: Enhanced Edition server: proximity voice chat, plus the videos, books, dice and 3D objects the server shows you during the story.
+## Vox Fabula Companion (English)
 
-Download `VoxFabula-Companion-Setup-<version>.exe` from **[Releases](../../releases/latest)**, run it (no admin rights needed), enter your NWN account name and press **Connect**. Windows 10/11 64-bit.
+The companion app for **[Vox Fabula](https://voxfabula.it)**, an Italian roleplaying server for Neverwinter Nights:
+Enhanced Edition.
 
-© Heeruken. All rights reserved. Free to download and use to play on Vox Fabula; redistribution, modification and decompilation are not permitted. Includes Mumble (BSD license) and its libraries under their own licenses (see `mumble\licenses`).
+- **Proximity voice**: you hear the people near you in game, quieter as they walk away and muffled behind walls. Talk (16 m) or
+  shout (35 m); push-to-talk on any key or mouse side button, or open mic.
+- **One button**: *Join the game* opens Neverwinter Nights straight into the server. Joined from the game itself? Voice
+  turns on anyway, and off when you close the game.
+- **Cinema and stage**: the videos, books, dice and 3D objects the server shows you during the story.
+- **News and game nights** on the first page; **updates itself** when a new version is out.
+
+Download `VoxFabula-Companion-Setup-<version>.exe` from the **[latest release](../../releases/latest)**, run it (no admin
+rights needed), enter your NWN account name and press **Join the game**. Windows 10/11 64-bit.
+
+© Heeruken. All rights reserved. Free to download and use to play on Vox Fabula; redistribution, modification and
+decompilation are not permitted. Includes Mumble (BSD license) and its libraries under their own licenses (see
+`mumble\licenses`).
