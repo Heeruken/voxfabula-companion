@@ -33,6 +33,19 @@
 - **Vedi chi sta parlando.** Sopra il personaggio compare il simbolo della voce.
 - **Tasto per parlare o voce aperta.** Scegli il tasto che vuoi, anche i tasti laterali del mouse, e regola il volume del tuo microfono.
 
+## Il server ti mostra la storia
+
+<p align="center">
+  <img src="media/palco_libro.gif" alt="Un trattato di erbe si apre sopra il gioco e si sfoglia pagina per pagina" width="49%">
+  <img src="media/palco_esamina.gif" alt="Un idolo in 3D si gira col mouse; cliccando un punto si tira il d20 e il diario rivela cosa si scopre" width="49%">
+</p>
+
+- **Libri da sfogliare.** Diari, trattati, lettere con la ceralacca, avvisi, lapidi: si aprono sopra il gioco e si girano
+  le pagine come un libro vero.
+- **Oggetti in 3D da esaminare.** Lo giri col mouse e clicchi i punti che ti incuriosiscono: si tira il dado con la tua
+  abilità, e se il tiro riesce il diario ti dice cosa hai scoperto. Chi è con te vede l'oggetto girare insieme a te.
+- **Video** che il master manda a tutto il gruppo nel momento giusto della storia.
+
 ## Un tasto solo
 
 <p align="center">
@@ -42,7 +55,6 @@
 - **Entra in gioco** apre Neverwinter Nights e ti porta dritto al server.
 - **Entri da solo dal gioco?** La voce si accende comunque, e si spegne quando chiudi il gioco.
 - **Il server è aperto?** Te lo dice la prima pagina, con quanti giocatori ci sono già.
-- **Cinema e palco**: i video, i libri, i dadi e gli oggetti 3D che il server ti mostra durante la storia.
 - **Notizie e serate**: l'ultima storia della Lore e la prossima serata, sulla prima pagina.
 - **Si aggiorna da solo**: quando esce una versione nuova, te la propone all'avvio.
 
@@ -93,7 +105,8 @@ Enhanced Edition.
   shout (35 m); push-to-talk on any key or mouse side button, or open mic.
 - **One button**: *Join the game* opens Neverwinter Nights straight into the server. Joined from the game itself? Voice
   turns on anyway, and off when you close the game.
-- **Cinema and stage**: the videos, books, dice and 3D objects the server shows you during the story.
+- **Books and 3D objects**: page-turning books and letters open over the game; 3D objects you rotate and inspect,
+  rolling your skill on a d20 to discover their secrets; videos the game master sends to the whole party.
 - **News and game nights** on the first page; **updates itself** when a new version is out.
 
 Download `VoxFabula-Companion-Setup-<version>.exe` from the **[latest release](../../releases/latest)**, run it (no admin
